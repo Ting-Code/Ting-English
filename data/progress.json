@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "stage": "foundations",
+  "goal": {
+    "exam": "TOEFL",
+    "testDate": null,
+    "targetScore": null
+  },
+  "lessons": [],
+  "vocabulary": [],
+  "practice": []
+}
