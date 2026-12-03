@@ -2,7 +2,12 @@
 
 用 git 在几台电脑之间同步英语学习进度。网页只是编辑器，真正的记录是仓库里的 `data/progress.json`。换一台电脑后 pull 下来，看到的是同一份进度。
 
-当前计划按这个顺序走：先打通用英语基础，再学学术英语，然后练托福题型。考试日期和目标分都还没定，可以先空着。
+当前计划按这个顺序走：先打通用英语基础，再学学术英语，然后练托福题型。考试日期和目标分都还没定，可以先空着。正式大纲是仓库根目录里的两份普通文件，不需要专门的软件才能打开：
+
+- [toefl-study-plan.md](toefl-study-plan.md)：Markdown。用任何文本编辑器打开，GitHub 上也能直接看。
+- [toefl-study-plan.html](toefl-study-plan.html)：HTML。用任何浏览器打开，也可以在资源管理器里双击。
+
+这两份是同一份学习计划。进度记录仍在 `data/progress.json`，和计划分开保存。
 
 不需要 `npm install`。这个项目没有第三方依赖。
 
@@ -170,9 +175,11 @@ git push
 
 ## 文件
 
+- [toefl-study-plan.md](toefl-study-plan.md)：正式学习计划，Markdown，任何编辑器都能开
+- [toefl-study-plan.html](toefl-study-plan.html)：同一份学习计划，HTML，任何浏览器都能开
 - `data/progress.json`：进度。会跟着 git 走的就是它
 - `server.js`：本机小服务
-- `public/`：页面
+- `public/`：记进度的页面
 - `check.js`：检查进度文件
 
-这个版本不排课，也不连词典或报名网站。它只把学过的内容留下来，并用 git 同步。
+学习计划写在上面的 Markdown 和 HTML 里。记进度的页面不排课，也不连词典或报名网站。它只把学过的内容留下来，并用 git 同步。

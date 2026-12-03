@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ting 的托福学习计划</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #fff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --line: #e7e5e4;
+      --accent: #1e3a5f;
+      --accent-soft: #e8eef5;
+      --warn: #7c2d12;
+      --warn-bg: #fff7ed;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+    header { margin-bottom: 1.5rem; }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.75rem;
+      line-height: 1.3;
+    }
+    .meta { color: var(--muted); margin: 0; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin: 1.25rem 0;
+    }
+    .metric {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 0.9rem 0.8rem;
+      text-align: center;
+    }
+    .metric strong { display: block; font-size: 1.15rem; }
+    .metric span { color: var(--muted); font-size: 0.85rem; }
+    .callout {
+      background: var(--warn-bg);
+      border: 1px solid #fed7aa;
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+    .callout strong { display: block; color: var(--warn); margin-bottom: 0.35rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.25rem 1.2rem 1.4rem;
+      margin: 0 0 1.1rem;
+    }
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.2rem;
+    }
+    p { margin: 0 0 0.9rem; }
+    ol.steps {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    ol.steps li { margin: 0 0 0.75rem; }
+    ol.steps li:last-child { margin-bottom: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.2rem 0 0.9rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--accent-soft); }
+    .path {
+      display: grid;
+      gap: 0.8rem;
+      margin: 0.2rem 0 1rem;
+    }
+    .path article {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0.8rem 0.9rem;
+    }
+    .path .lead {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .path h3 { margin: 0.15rem 0 0.3rem; font-size: 1rem; }
+    .path p { margin: 0; color: var(--muted); }
+    ul.links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ul.links li {
+      border-top: 1px solid var(--line);
+      padding: 0.75rem 0;
+    }
+    ul.links li:first-child { border-top: 0; padding-top: 0; }
+    ul.links a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    ul.links a:hover { text-decoration: underline; }
+    ul.links .site { display: block; color: var(--muted); font-size: 0.85rem; }
+    footer {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 600px) {
+      .metrics { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; }
+      section, .metric, .callout { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ting 的托福学习计划</h1>
+      <p class="meta">每天 15 到 20 分钟 · 金融和科技素材 · 含分级实时新闻</p>
+    </header>
+
+    <div class="metrics">
+      <div class="metric"><strong>15–20 分钟</strong><span>每次练习</span></div>
+      <div class="metric"><strong>6 天</strong><span>每周练习</span></div>
+      <div class="metric"><strong>1 天</strong><span>轻松复习或休息</span></div>
+    </div>
+
+    <div class="callout">
+      <strong>先读这一条</strong>
+      先不要做完整的官方托福模考。一篇文章如果几乎每个词都要查，就换更简单的版本，或回到入门对话课。累了就停，不要用加时长来补。
+    </div>
+
+    <section>
+      <h2>前 7 天</h2>
+      <p>从今天就可以开始。解释用中文，练习用英语。每天控在 15 到 20 分钟。</p>
+      <ol class="steps">
+        <li><strong>第 1 天 · 金钱入门对话。</strong> 听 BBC Real Easy English 的 Talking about money，对照文字。记 5 个新词。用英语说一句：I want to improve my English.</li>
+        <li><strong>第 2 天 · 科技入门对话。</strong> 听 Talking about technology，对照文字。写一句关于自己工作的英语，例如：I am a frontend engineer.</li>
+        <li><strong>第 3 天 · 跟读。</strong> 重听第 1 天的金钱对话。暂停并跟读短句。抄 3 个和钱有关的短语。</li>
+        <li><strong>第 4 天 · 入门课程。</strong> 打开 VOA Let's Learn English Level 1，从 Lesson 1 开始。再复习第 2 天的两个科技词。</li>
+        <li><strong>第 5 天 · 词汇与短邮件。</strong> 做英国文化协会 LearnEnglish 的 Money 词汇练习（页面标为 A2）。再写一封三句英语短邮件，可以写练习计划或一件工作事。</li>
+        <li><strong>第 6 天 · 第一则分级新闻。</strong> 读 News in Levels 的 Amazon workers are not happy（Level 1，页面日期 2026年12月3日）。先读再听。用英语说你听懂了什么，能说多少说多少。</li>
+        <li><strong>第 7 天 · 轻松复习。</strong> 只复习笔记，不学新材料。若第 6 天已经能抓住大意，可以试同一则新闻的 Level 2；若仍觉得难，就只复习单词。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>每周节奏</h2>
+      <p>第一周之后按这个节奏重复。工作日与周末各 15 到 20 分钟即可。周五固定跟一则金融或科技新闻。</p>
+      <table>
+        <thead><tr><th></th><th>练习</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">周一</th><td>金钱主题听力，记 5 个词</td></tr>
+          <tr><th scope="row">周二</th><td>科技主题阅读，写 1 到 2 句</td></tr>
+          <tr><th scope="row">周三</th><td>跟读短句，再开口 1 分钟</td></tr>
+          <tr><th scope="row">周四</th><td>短写作：邮件或 3 句话</td></tr>
+          <tr><th scope="row">周五</th><td>分级新闻：News in Levels 选一则金融或科技，从 Level 1 读起</td></tr>
+          <tr><th scope="row">周六</th><td>复习本周词汇，再说一遍周五的新闻</td></tr>
+          <tr><th scope="row">周日</th><td>轻松复习或休息</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>三条路径</h2>
+      <p>先打日常英语底子，再进学术英语和新闻，最后才练 2026 年托福 iBT 题型。不按固定周数换阶段，按能否看懂和说出来判断。</p>
+      <table>
+        <thead><tr><th>阶段</th><th>怎么练</th><th>何时往下</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1 打底</th><td>短对话、短课文、跟读和一句一句写</td><td>能抓住入门短文大意，并就工作或花钱说四五句</td></tr>
+          <tr><th scope="row">2 学术与新闻</th><td>同一则新闻从 Level 1 升到 2、3，再听中上级新闻讲解，写一小段</td><td>能跟下一则较长的学习者新闻，并写八到十句</td></tr>
+          <tr><th scope="row">3 托福题型</th><td>用官方 2026 年格式练单题，再考虑完整计时练习</td><td>定下考试日期后，再加计时模考</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>实时新闻怎么跟</h2>
+      <p>按难度逐步接近原版财经和科技新闻，不要一开始就读原版商业报道。以下标题均为 2026 年 12 月 3 日查阅到的真实篇目。</p>
+      <div class="path">
+        <article>
+          <div class="lead">现在</div>
+          <h3>News in Levels</h3>
+          <p>同一则新闻有 Level 1、2、3。先读 Level 1。站点持续更新，选公司、市场、科技或经济类报道。</p>
+        </article>
+        <article>
+          <div class="lead">接下来</div>
+          <h3>Learning English from the News</h3>
+          <p>BBC Learning English 的中上级新闻课，页面标为 Upper intermediate。站点写明每周三更新这一档。</p>
+        </article>
+        <article>
+          <div class="lead">再后面</div>
+          <h3>BBC 商业与科技</h3>
+          <p>直接读 BBC Business 和 BBC Technology 的原版报道。先看标题和前几段，能抓住大意再往下读。</p>
+        </article>
+      </div>
+      <table>
+        <thead><tr><th>篇目</th><th>适合</th><th>页面日期</th></tr></thead>
+        <tbody>
+          <tr><td>Amazon workers are not happy</td><td>入门分级新闻 Level 1</td><td>2026年12月3日</td></tr>
+          <tr><td>More cyberattacks in Europe and the US</td><td>入门分级新闻 Level 1</td><td>2026年11月30日</td></tr>
+          <tr><td>Cyber-attacks on shops</td><td>中上级学习英语新闻</td><td>2026年11月4日</td></tr>
+          <tr><td>Why do people buy gold?</td><td>中级金融听力</td><td>2026年10月15日</td></tr>
+          <tr><td>How Nvidia became a money-making machine worth trillions</td><td>后期原版科技与财经新闻</td><td>2026年12月3日查阅时仍在 BBC 科技与商业栏目</td></tr>
+        </tbody>
+      </table>
+      <p>每周五这样用一则新闻：先读 Level 1，记 5 个词，用英语写 3 句说清这则新闻讲了什么。能读懂后再看 Level 2。进入阶段 2 后，可在周三加一期 Learning English from the News，再到 BBC 商业或科技栏目对照同主题的原版报道。</p>
+    </section>
+
+    <section>
+      <h2>四项技能怎么练</h2>
+      <p>对照 2026 年 1 月起的托福 iBT 题型。前两阶段用金融和科技素材打底子，第三阶段再直接练这些题型。</p>
+      <table>
+        <thead><tr><th>技能</th><th>怎么练</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">阅读</th><td>先读懂短文；再看账单、通知、应用说明等日常文字；后期再读较长的科技或经济解释。</td></tr>
+          <tr><th scope="row">听力</th><td>听一句话，说出合适回答；再听入门对话和分级新闻；后期听较长的新闻讲解。</td></tr>
+          <tr><th scope="row">写作</th><td>练组句；写工作或账单相关的短邮件；就一则新闻写一小段看法。</td></tr>
+          <tr><th scope="row">口语</th><td>跟读短音频；回答短问，例如工作、花钱或刚读过的新闻。</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2026 年托福 iBT 怎么考</h2>
+      <p>以下内容来自 ETS 官方 Test Content 页面，于 2026 年 12 月 3 日查询。考试顺序是阅读、听力、写作、口语。时长不含说明，官方建议预留约两小时。因为阅读和听力会调整难度，实际时长和题量可能会变。考试中间没有安排休息。</p>
+      <table>
+        <thead><tr><th>部分</th><th>题型</th><th>题量</th><th>大约时长</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">阅读</th><td>Complete the Words；Read in Daily Life；Read an Academic Passage</td><td>50</td><td>30 分钟</td></tr>
+          <tr><th scope="row">听力</th><td>Listen and Choose a Response；Listen to a Conversation；Listen to an Announcement；Listen to an Academic Talk</td><td>47</td><td>29 分钟</td></tr>
+          <tr><th scope="row">写作</th><td>Build a Sentence；Write an Email；Write for an Academic Discussion</td><td>12</td><td>23 分钟</td></tr>
+          <tr><th scope="row">口语</th><td>Listen and Repeat；Take an Interview</td><td>11</td><td>8 分钟</td></tr>
+        </tbody>
+      </table>
+      <p>四项分数和总分都用 1 到 6 分制。总分是四项平均，四舍五入到最近的 0.5 分。自 2026 年 1 月起的两年过渡期内，还会同时给出可对照的 0 到 120 分制总分。</p>
+    </section>
+
+    <section>
+      <h2>本周先打开这些</h2>
+      <ul class="links">
+        <li><a href="https://www.bbc.com/learningenglish/english/features/real-easy-english/250221">Talking about money</a><span class="site">BBC Real Easy English · 2025年2月21日</span></li>
+        <li><a href="https://www.bbc.com/learningenglish/english/features/real-easy-english/241115">Talking about technology</a><span class="site">BBC Real Easy English · 2024年11月15日</span></li>
+        <li><a href="https://learningenglish.voanews.com/p/5644.html">Let's Learn English Level 1</a><span class="site">VOA Learning English</span></li>
+        <li><a href="https://learnenglish.britishcouncil.org/free-resources/vocabulary/a1-a2/money">Money 词汇练习</a><span class="site">British Council LearnEnglish</span></li>
+        <li><a href="https://www.newsinlevels.com/products/amazon-workers-are-not-happy-level-1/">Amazon workers are not happy — Level 1</a><span class="site">News in Levels · 2026年12月3日</span></li>
+        <li><a href="https://www.newsinlevels.com/">News in Levels 首页</a><span class="site">News in Levels</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>新闻与官方练习，稍后再用</h2>
+      <ul class="links">
+        <li><a href="https://www.newsinlevels.com/products/more-cyberattacks-in-europe-and-the-us-level-1/">More cyberattacks in Europe and the US — Level 1</a><span class="site">News in Levels · 2026年11月30日</span></li>
+        <li><a href="https://www.bbc.com/learningenglish/english/features/learning-english-from-the-news_2026/261104">Cyber-attacks on shops</a><span class="site">BBC Learning English from the News · 2026年11月4日</span></li>
+        <li><a href="https://www.bbc.com/learningenglish/english/features/learning-english-from-the-news_2026">Learning English from the News（2026）</a><span class="site">BBC Learning English</span></li>
+        <li><a href="https://www.bbc.com/learningenglish/english/features/6-minute-english_2026/ep-261015">Why do people buy gold?</a><span class="site">BBC 6 Minute English · 2026年10月15日</span></li>
+        <li><a href="https://www.bbc.com/business">BBC Business</a><span class="site">BBC News</span></li>
+        <li><a href="https://www.bbc.com/technology">BBC Technology</a><span class="site">BBC News</span></li>
+        <li><a href="https://www.bbc.com/news/articles/cmlywr43871do">How Nvidia became a money-making machine worth trillions</a><span class="site">BBC News</span></li>
+        <li><a href="https://www.ets.org/toefl/test-takers/ibt/about/content.html">TOEFL iBT Test Content</a><span class="site">ETS</span></li>
+        <li><a href="https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-1.pdf">Official Practice Test 1（PDF）</a><span class="site">ETS</span></li>
+        <li><a href="https://www.ets.org/toefl/test-takers/ibt/prepare/sample-test-jan-2026-1.html">Official Sample Test, January 2026</a><span class="site">ETS</span></li>
+      </ul>
+      <p>之后可以把练习记录放进 Ting-English 仓库，方便在不同电脑同步。现在不必等它建好再开始。</p>
+    </section>
+
+    <footer>
+      材料于 2026 年 12 月 3 日查阅。托福题型来自 ETS 官方 Test Content 页面。新闻标题与链接于同日查阅。这是一份可在任何浏览器中打开的 HTML 文件。
+    </footer>
+  </main>
+</body>
+</html>
